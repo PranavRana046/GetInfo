@@ -8,7 +8,8 @@ import { router, useLocalSearchParams } from "expo-router";
 import * as Sharing from "expo-sharing";
 import { useState } from "react";
 import { Alert, StyleSheet, View } from "react-native";
-import ImageViewing from "react-native-image-viewing";
+//import ImageViewing from "react-native-image-viewing";
+import ImageViewing from "@/components/PlatformImageViewer";
 export default function ViewerScreen() {
   const { id, uri, name } = useLocalSearchParams<{
     id: string,
