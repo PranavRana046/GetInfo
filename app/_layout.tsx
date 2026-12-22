@@ -7,7 +7,7 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import 'react-native-reanimated';
 
 export const unstable_settings = {
-  anchor: '(tabs0',
+  anchor: '(tabs)',
 };
 
 export default function RootLayout() {
